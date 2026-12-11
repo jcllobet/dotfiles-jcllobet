@@ -1,37 +1,3 @@
 {
-    "window.commandCenter": 1,
-    "vim.normalModeKeyBindingsNonRecursive": [
-        {
-            "before": [
-                "j"
-            ],
-            "after": [
-                "h"
-            ]
-        },
-        {
-            "before": [
-                "k"
-            ],
-            "after": [
-                "j"
-            ]
-        },
-        {
-            "before": [
-                "l"
-            ],
-            "after": [
-                "k"
-            ]
-        },
-        {
-            "before": [
-                ";"
-            ],
-            "after": [
-                "l"
-            ]
-        }
-    ]
+    "window.commandCenter": 1
 }

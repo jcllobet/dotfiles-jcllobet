@@ -10,10 +10,7 @@ fd
 fzf
 ripgrep
 
-# macOS CLI
-reattach-to-user-namespace
-
-# Vendors 
+# Vendors
 awscli
 gh
 
