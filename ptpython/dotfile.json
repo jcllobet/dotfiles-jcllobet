@@ -1,8 +1,0 @@
-[
-  {
-    "comment": "",
-    "type": "symlink",
-    "source": "./config.py",
-    "target": "~/.config/ptpython/config.py"
-  }
-]

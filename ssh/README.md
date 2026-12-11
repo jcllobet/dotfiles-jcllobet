@@ -1,11 +1,11 @@
-If you have `fish` and `ssh` dotfiles installed then
+If you have the `ssh` dotfiles installed then
 
 - `ssh-agent` should already be running
 - all keys in `~/.ssh` should be picked up by `ssh-agent`
 
 then all you need to do is run:
 
-    ssh-keygen -t ed25519 -C "malthe.jorgensen@gmail.com"
+    ssh-keygen -t ed25519 -C "jcllobet@gmail.com"
 
 and that key should already be picked up by `ssh-agent`.
 
